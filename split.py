@@ -1,0 +1,15 @@
+import cv2 as cv
+import numpy as np
+img =cv.imread('1688623.jpg')
+cv.imshow('ele',img)
+b,g,r=cv.split(img) 
+cv.imshow('blue',b)
+cv.imshow('green',g)
+cv.imshow('red',r)
+merged=cv.merge([b,g,r])
+cv.imshow('merged',merged)
+print(img.shape)
+print(b.shape)
+print(g.shape)
+print(r.shape)
+cv.waitKey(0)
